@@ -1,0 +1,25 @@
+{
+  "version": "2026-12-28.snapshot.1",
+  "source": "https://chatgpt.com/plugins",
+  "captured_at": "2026-12-28T15:40:51.719Z",
+  "records": 6957,
+  "unique_ids": 6957,
+  "unique_names": 6904,
+  "unique_descriptions": 6780,
+  "category_count": 21,
+  "translation_status": {
+    "translated": 6947,
+    "already-chinese": 6,
+    "brand-only-source": 3,
+    "meaning-partially-unverified": 1
+  },
+  "desktop_scope": "桌面娱乐等差异条目未纳入，只有官方网页实际链接验证通过的记录进入发布数据库。",
+  "name_policy": "保留原名；中文显示名是已知中文用途/简介的双语标签，不宣称所有品牌拥有官方中文译名。",
+  "source_policy": "来自公开目录现行显示文本；独立译文，不纳入第三方旧译文。",
+  "sha256": {
+    "plugins.json": "f26d7d94dea01bdb71e564e978d2223e3912b77b0afe68193eb9ab530a95648f",
+    "plugins.csv": "f6c8e15cd1c95d3c8b3f84d049bc16dd34db74d06ba3fd39d2bfdfcd0b8ae0c4",
+    "README.md": "5c14f68a3852632a8b9ac18d392a1c347748ab54e56e03a8b13b4ade1141bd9c",
+    "NOTICE.md": "ee23bb79594e89d4de550869dfc6ff9521d6694e1d1e04021927737d7a43f16a"
+  }
+}
